@@ -1,0 +1,210 @@
+[
+  {
+    "productSpecCd": "AlicMeyvesi",
+    "name": "Alıç Meyvesi Karışımlı Ekstrakt",
+    "description": "Yeni Nesil Alıç Meyvesi Karışımlı Ekstrakt",
+    "productCategoryId": 1,
+    "volumeValue": 250,
+    "volumeUnit": "ml"
+  },
+  {
+    "productSpecCd": "BamyaTohumu",
+    "name": "Bamya Tohumu Karışımlı Ekstrakt",
+    "description": "Yeni Nesil Bamya Tohumu Karışımlı Ekstrakt",
+    "productCategoryId": 1,
+    "volumeValue": 250,
+    "volumeUnit": "ml"
+  },
+  {
+    "productSpecCd": "BiberiyeYapragi",
+    "name": "Biberiye Yaprağı Ekstrakt",
+    "description": "Yeni Nesil Biberiye Yaprağı Ekstrakt",
+    "productCategoryId": 1,
+    "volumeValue": 250,
+    "volumeUnit": "ml"
+  },
+  {
+    "productSpecCd": "DamarOtu",
+    "name": "Damar Otu Karışımlı Ekstrakt",
+    "description": "Yeni Nesil Damar Otu Karışımlı Ekstrakt",
+    "productCategoryId": 1,
+    "volumeValue": 250,
+    "volumeUnit": "ml"
+  },
+  {
+    "productSpecCd": "Enginar",
+    "name": "Enginar Karışımlı Ekstrakt",
+    "description": "Yeni Nesil Enginar Karışımlı Ekstrakt",
+    "productCategoryId": 1,
+    "volumeValue": 250,
+    "volumeUnit": "ml"
+  },
+  {
+    "productSpecCd": "HayitTohumu",
+    "name": "Yeni Nesil Hayıt Tohumu",
+    "description": "Yeni Nesil Hayıt Tohumu",
+    "productCategoryId": 1,
+    "volumeValue": 250,
+    "volumeUnit": "ml"
+  },
+  {
+    "productSpecCd": "GinkgoBiloba",
+    "name": "Ginkgo Biloba Ekstrakt",
+    "description": "Yeni Nesil Ginkgo Biloba Ekstrakt",
+    "productCategoryId": 1,
+    "volumeValue": 250,
+    "volumeUnit": "ml"
+  },
+  {
+    "productSpecCd": "KinaKina",
+    "name": "Kına Kına Karışımlı Ekstrakt",
+    "description": "Yeni Nesil Kına Kına Karışımlı Ekstrakt",
+    "productCategoryId": 1,
+    "volumeValue": 250,
+    "volumeUnit": "ml"
+  },
+  {
+    "productSpecCd": "KudretNari",
+    "name": "Kudret Narı Karışımlı Ekstrakt",
+    "description": "Yeni Nesil Kudret Narı Karışımlı Ekstrakt",
+    "productCategoryId": 1,
+    "volumeValue": 250,
+    "volumeUnit": "ml"
+  },
+  {
+    "productSpecCd": "SariKantaron",
+    "name": "Sarı Kantaron Karışımlı Ekstrakt",
+    "description": "Yeni Nesil Sarı Kantaron Karışımlı Ekstrakt",
+    "productCategoryId": 1,
+    "volumeValue": 250,
+    "volumeUnit": "ml"
+  },
+  {
+    "productSpecCd": "SiyahUzum",
+    "name": "Siyah Üzüm Karışımlı Ekstrakt",
+    "description": "Yeni Nesil Siyah Üzüm Karışımlı Ekstrakt",
+    "productCategoryId": 1,
+    "volumeValue": 250,
+    "volumeUnit": "ml"
+  },
+  {
+    "productSpecCd": "Tarcin",
+    "name": "Tarçın Karışımlı Ekstrak",
+    "description": "Yeni Nesil Tarçın Karışımlı Ekstrak",
+    "productCategoryId": 1,
+    "volumeValue": 250,
+    "volumeUnit": "ml"
+  },
+  {
+    "productSpecCd": "YakiOtu",
+    "name": "Yakı Otu Karışımlı",
+    "description": "Yeni Nesil Yakı Otu Karışımlı",
+    "productCategoryId": 1,
+    "volumeValue": 250,
+    "volumeUnit": "ml"
+  },
+  {
+    "productSpecCd": "Zencefil",
+    "name": "Zencefil Karışımlı Ekstrakt",
+    "description": "Yeni Nesil Zencefil Karışımlı Ekstrakt",
+    "productCategoryId": 1,
+    "volumeValue": 250,
+    "volumeUnit": "ml"
+  },
+  {
+    "productSpecCd": "Zerdecal",
+    "name": "Zerdeçal Karışımlı Ekstrakt",
+    "description": "Yeni Nesil Zerdeçal Karışımlı Ekstrakt",
+    "productCategoryId": 1,
+    "volumeValue": 250,
+    "volumeUnit": "ml"
+  },
+  {
+    "productSpecCd": "AtKuyrugu",
+    "name": "At Kuyuğu Karışımlı Ekstrakt",
+    "description": "At Kuyuğu Karışımlı Ekstrakt",
+    "productCategoryId": 2,
+    "volumeValue": 250,
+    "volumeUnit": "ml"
+  },
+  {
+    "productSpecCd": "CaksirOtu",
+    "name": "Çakşır Otu Karışımlı Ekstrakt",
+    "description": "Çakşır Otu Karışımlı Ekstrakt",
+    "productCategoryId": 2,
+    "volumeValue": 250,
+    "volumeUnit": "ml"
+  },
+  {
+    "productSpecCd": "UzumCekirdegi",
+    "name": "Üzüm Çekirdeği Karışımlı Ekstrakt",
+    "description": "Üzüm Çekirdeği Karışımlı Ekstrakt",
+    "productCategoryId": 2,
+    "volumeValue": 250,
+    "volumeUnit": "ml"
+  },
+  {
+    "productSpecCd": "ProbiyotikliYakiOtu",
+    "name": "Probiyotikli Yakı Otu Karışımlı Ekstrakt",
+    "description": "Probiyotikli Yakı Otu Karışımlı Ekstrakt",
+    "productCategoryId": 2,
+    "volumeValue": 250,
+    "volumeUnit": "ml"
+  },
+  {
+    "productSpecCd": "ProbiyotikliZerdecal",
+    "name": "Probiyotikli Zerdeçal Karışımlı Ekstrakt",
+    "description": "Probiyotikli Zerdeçal Karışımlı Ekstrakt",
+    "productCategoryId": 2,
+    "volumeValue": 250,
+    "volumeUnit": "ml"
+  },
+  {
+    "productSpecCd": "ProbiyotikliZeytinYapragi",
+    "name": "Probiyotikli Zeytin Yaprağı Karışımlı Ekstrakt",
+    "description": "Probiyotikli Zeytin Yaprağı Karışımlı Ekstrakt",
+    "productCategoryId": 2,
+    "volumeValue": 250,
+    "volumeUnit": "ml"
+  },
+  {
+    "productSpecCd": "Kemikİligi",
+    "name": "Kemik İliği Tozu",
+    "description": "Probiyotikli Kemik İliği Tozu",
+    "productCategoryId": 3,
+    "volumeValue": 340,
+    "volumeUnit": "gr"
+  },
+  {
+    "productSpecCd": "Bifido",
+    "name": "Vikifarma Bifido",
+    "description": "Vikifarma Bifido",
+    "productCategoryId": 3,
+    "volumeValue": 10,
+    "volumeUnit": "gr"
+  },
+  {
+    "productSpecCd": "GIS",
+    "name": "Vikifarma GIS",
+    "description": "Vikifarma GIS",
+    "productCategoryId": 3,
+    "volumeValue": 10,
+    "volumeUnit": "gr"
+  },
+  {
+    "productSpecCd": "HMD",
+    "name": "Vikifarma HMD",
+    "description": "Vikifarma HMD",
+    "productCategoryId": 3,
+    "volumeValue": 10,
+    "volumeUnit": "gr"
+  },
+  {
+    "productSpecCd": "SlimFit",
+    "name": "Vikifarma SlimFit",
+    "description": "Vikifarma SlimFit",
+    "productCategoryId": 3,
+    "volumeValue": 10,
+    "volumeUnit": "gr"
+  }
+]

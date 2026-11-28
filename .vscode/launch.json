@@ -1,0 +1,37 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Launch ECommerce.Api",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build",
+      "program": "${workspaceFolder}/ECommerce.Api/bin/Debug/net8.0/ECommerce.Api.dll",
+      "args": [],
+      "cwd": "${workspaceFolder}/ECommerce.Api",
+      "stopAtEntry": false,
+      "env": {
+        "DOTNET_SYSTEM_GLOBALIZATION_INVARIANT": "false"
+      }
+    },
+    {
+      "name": "C/C++ Runner: Debug Session",
+      "type": "cppdbg",
+      "request": "launch",
+      "args": [],
+      "stopAtEntry": false,
+      "externalConsole": true,
+      "cwd": "c:/Etem/Codes/.Net/ECommerce/ECommerce.Api/Controllers",
+      "program": "c:/Etem/Codes/.Net/ECommerce/ECommerce.Api/Controllers/build/Debug/outDebug",
+      "MIMode": "gdb",
+      "miDebuggerPath": "gdb",
+      "setupCommands": [
+        {
+          "description": "Enable pretty-printing for gdb",
+          "text": "-enable-pretty-printing",
+          "ignoreFailures": true
+        }
+      ]
+    }
+  ]
+}

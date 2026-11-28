@@ -1,0 +1,78 @@
+services:
+  traefik:
+    env_file:
+      - .env
+    image: traefik:v2.10 
+    container_name: traefik
+    restart: always
+    command:
+      # Global settings
+      - --api.dashboard=true
+      - --api.insecure=true
+      - --entrypoints.web.address=:80
+      - --entrypoints.websecure.address=:443
+      - --providers.docker=true
+      - --providers.docker.exposedbydefault=false
+      
+      # Let's Encrypt settings
+      - --certificatesresolvers.letsencrypt.acme.email=etem.ucar@gmail.com
+      - --certificatesresolvers.letsencrypt.acme.storage=/letsencrypt/acme.json
+      - --certificatesresolvers.letsencrypt.acme.dnschallenge=true
+      - --certificatesresolvers.letsencrypt.acme.dnschallenge.provider=cloudflare
+      - --certificatesresolvers.letsencrypt.acme.dnschallenge.delaybeforecheck=60
+      
+      # Logging
+      - --log.level=DEBUG
+
+    ports:
+      - "80:80"     
+      - "443:443"   
+      - "8080:8080" 
+
+    environment:
+      - CF_DNS_API_TOKEN=${CF_DNS_API_TOKEN}    
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock:ro
+      - traefik-certs:/letsencrypt
+    
+    networks:
+      - demetem.store
+
+  ecommerce-api:
+    build:
+      context: .
+    image: ecommerce-api-dev:latest
+    container_name: ecommerce-api-container
+    restart: always
+
+    labels:
+      - "traefik.enable=true"
+      - "traefik.http.routers.ecommerce-api.rule=Host(`demetem.store`,`www.demetem.store`)"
+      - "traefik.http.routers.ecommerce-api.entrypoints=websecure"
+      - "traefik.http.routers.ecommerce-api.tls.certresolver=letsencrypt"
+      - "traefik.http.services.ecommerce-api.loadbalancer.server.port=8080"
+      
+      # HTTP -> HTTPS redirect
+      - "traefik.http.middlewares.redirect-to-https.redirectscheme.scheme=https"
+      - "traefik.http.routers.http-catchall.rule=hostregexp(`{host:.+}`)"
+      - "traefik.http.routers.http-catchall.entrypoints=web"
+      - "traefik.http.routers.http-catchall.middlewares=redirect-to-https"
+
+    volumes:
+      - .:/src 
+      - /src/ECommerce.Api/bin
+    
+    environment:
+      - ASPNETCORE_URLS=http://+:8080 
+      
+    command: dotnet watch run --project ECommerce.Api/ECommerce.Api.csproj --urls http://0.0.0.0:8080
+    
+    networks:
+      - demetem.store
+
+networks:
+  demetem.store:
+    driver: bridge
+
+volumes:
+  traefik-certs:

@@ -1,0 +1,182 @@
+{
+  "description": "At Kuyuğu Karışımlı Ekstrakt 250ml",
+  "productSpecId": 1,
+  "offerCdPrefix": "",
+  "offerCdPostfix": "_250ml",
+  "contentType": "CONTENT",
+  "text": "<b>At Kuyruğu Ekstraktı: Doğal Şifa Kaynağı</b><br /><br /><b>Eklem ve Diz Ağrılarına Destek</b><br />At Kuyruğu Ekstraktı, doğal silisyum içeriği sayesinde ağrı kesici etki gösterir ve eklem, diz ağrılarını hafifletir. Hareket kabiliyetini artırarak daha aktif bir yaşam sunar.<br /><br /><b>Bağışıklık Sistemini Güçlendirir</b><br />Vücut direncini korur ve kan değerlerini dengede tutar. Kolesterol seviyesini düzenleyerek bağışıklık sistemini destekler ve göz sağlığını güçlendirir.<br /><br /><b>Cilt ve Saç Sağlığına Katkı</b><br />Cildin yenilenmesine katkı sağlayarak daha genç bir görünüm elde etmeye yardımcı olur. Saç köklerini besler ve saçların sağlıklı uzamasını destekler.<br /><br /><b>Sindirim Sistemi Dostu</b><br />Bağırsakların düzenli çalışmasına yardımcı olarak hazımsızlık ve şişkinliği hafifletir. Adet söktürücü özelliği sayesinde karın bölgesindeki rahatsızlıkları azaltır.<br /><br /><b>Karaciğer Sağlığı ve Detoks Etkisi</b><br />At Kuyruğu Ekstraktı, karaciğer sağlığını destekler. Antioksidan özelliği sayesinde ödem atıcı ve idrar söktürücü etkiye sahiptir.<br /><br /><b>Ağız ve Boğaz Sağlığı</b><br />Antiseptik özelliği sayesinde ağız ve boğazda oluşan yaralara ve tahrişlere iyi gelir. Daha rahat ve sağlıklı bir ağız yapısı sağlar.<br /><br /><b>Zihinsel Performansı Artırır</b><br />Hafızayı güçlendiren At Kuyruğu Ekstraktı, konsantrasyonu artırır ve unutkanlık problemlerinin azalmasına yardımcı olur.<br /><br /><b>Doğal İltihap Giderici</b><br />Vücutta oluşan iltihapların tedavi sürecine destek olur ve iyileşme hızını artırır.  ",
+  "medias": [
+    1,2,3
+  ],
+  "prices": [
+    2
+  ],
+  "validFrom": "2025-07-15",
+  "validThru": "9000-12-31",
+  "statusId": 0,
+  "isDeleted": 0
+}
+{
+  "description": "Çakşır Otu Karışımlı Ekstrakt 250ml",
+  "productSpecId": 2,
+  "offerCdPrefix": "",
+  "offerCdPostfix": "_250ml",
+  "contentType": "CONTENT",
+  "text": "<b>Çakşır Otu;</b><br /><br />Doğal afrodizyak etkisiyle cinsel gücü artıran bir bitkidir.<br /><br />Aynı zamanda, kas ve eklemlerdeki ağrıları dindirmeye yardımcı olur.<br /><br />Sinir sisteminin sağlıklı çalışmasını destekleyerek genel iyilik hali üzerinde olumlu etkiler sunar.<br /><br />Doğal formülü ile vücutta denge sağlar ve sağlığı destekler.  ",
+  "medias": [
+    4,5,6
+  ],
+  "prices": [
+    2
+  ],
+  "validFrom": "2025-07-15",
+  "validThru": "9000-12-31",
+  "statusId": 0,
+  "isDeleted": 0
+}
+{
+  "description": "Yeni Nesil Bamya Tohumu Karışımlı Ekstrakt 250ml",
+  "productSpecId": 3,
+  "offerCdPrefix": "",
+  "offerCdPostfix": "_250ml",
+  "contentType": "CONTENT",
+  "text": "<ul>Doğal Destek ve Sağlık Kaynağı</ul><br /><br />Bamya Tohumu, sağlık ve iyilik için geniş kapsamlı bir doğal çözüm sunar. İşte bu eşsiz ekstraktın sunduğu bazı faydalar:<ul><li>Atkuyruğu otu, silisyum içeriğiyle ağrı kesici bir etki oluşturur ve eklem ve diz ağrılarını hafifletir.</li><li>Vücut direncini korur ve kan değerlerini dengede tutarak sağlıklı bir yaşam için destek sağlar.</li><li>Vücudun yenilenmesinde önemli bir etkiye sahiptir ve cilt sağlığını desteklerken saçları da besler.</li><li>Bağırsakları çalıştırır, kolestrolü dengeleyerek bağışıklık sistemini güçlendirir ve göz sağlığını destekler.</li><li>Karaciğer sağlığını destekler ve antioksidan özelliği ile ödem atıcı ve idrar söktürücüdür.</li><li>Antiseptik özelliği ile ağız ve boğazda oluşan tahriş ya da yaralara iyi gelir.</li><li>Hafızayı güçlendirir, konsantrasyonu artırır ve unutkanlığın azalmasına yardımcı olur.</li><li>Adet söktürücü etkiye sahiptir ve karın bölgesinde oluşan şişkinlik ve hazımsızlığa iyi gelir.</li><li>Vücutta oluşan iltihaplarda tedavi edici etkiye sahiptir.</li></ul><br />Bamya Tohumu ekstraktı, doğanın mucizevi gücünü kullanarak sağlığınızı desteklemek için güvenilir bir seçenektir. Sağlıklı ve mutlu bir yaşam için doğal çözüm arayanlar için idealdir!    ",
+  "medias": [
+    7,8,9
+  ],
+  "prices": [
+    2
+  ],
+  "validFrom": "2025-07-15",
+  "validThru": "9000-12-31",
+  "statusId": 0,
+  "isDeleted": 0
+}
+{
+  "description": "Yeni Nesil Alıç Meyvesi Karışımlı Ekstrakt 250ml",
+  "productSpecId": 4,
+  "offerCdPrefix": "",
+  "offerCdPostfix": "_250ml",
+  "contentType": "CONTENT",
+  "text": "<b>Alıç Meyvesi Ekstraktı Hakkında Genel Bilgi</b><br /><ul><li>Alıç, antioksidan içeriği ile serbest radikalleri vücuttan uzaklaştırmaya yardımcı olur.</li><li>Kanser gibi hastalıkların oluşumunu engellemeye yardımcıdır.</li><li>Enfeksiyonu önlemeye yardımcı olur.</li><li>Diyabet ve astım gibi kronik inflamasyonlara karşı vücudu savunur.</li><li>Alıç meyvesi Kalp ve damar sağlığı destek olduğu gibi bağışıklık sisteminin de güçlendirilmesine katkı sağlar. Ayrıca yağ yakımını destekleyici özelliği ile kilo kontrolüne yardımcı olur.</li><li>Beyin fonksiyonlarını ve hafızayı güçlendirir.</li><li>Alıç meyvesi kan damarlarını gevşeterek tansiyonu dengeleyebildiği için kan basıncının düşürülmesine yardımcı olur.</li><li>Kalp ritim bozukluğu, damar sertliği, çarpıntı gibi şikayetler için iyileştirici etkisi vardır. Kalp yetmezliği durumlarında oluşabilen göğüs ağrıları için  alıç meyvesinin faydalarını görmeye yardımcı olur.</li><li>Damarlarda plak oluşumuna neden olabilen trigliserid ve kolesterol seviyelerinin düşürülmesine yardımcıdır. İçeriğinde bulunan bileşikler ile damar sağlığının korunması noktasında iyileştirici etkisini gösterir.</li><li>Kan pıhtılaşması ve kemik sağlığı için gerekli olan K vitamini açısından da zengindir</li><li>Kalorisi düşüktür, kilo verme diyetlerinde gönül rahatlığıyla yenebilir.</li><li>Kemik sağlığını güçlendirmeye yardımcı olur.</li><li>Tansiyonun dengede olmasını sağlamaktadır</li></ul>  ",
+  "medias": [
+    10,11,12
+  ],
+  "prices": [
+    2
+  ],
+  "validFrom": "2025-07-15",
+  "validThru": "9000-12-31",
+  "statusId": 0,
+  "isDeleted": 0
+}
+{
+  "description": "Yeni Nesil Biberiye Yaprağı Ekstrakt 250ml",
+  "productSpecId": 5,
+  "offerCdPrefix": "",
+  "offerCdPostfix": "_250ml",
+  "contentType": "CONTENT",
+  "text": "<b>Biberiye Ekstraktı: Doğanın Şifalı İksiri</b><br /><br />Biberiye ekstraktı, birçok sağlık yararıyla bilinen doğal bir bitki özüdür. İşte bu eşsiz bitkinin sunduğu bazı faydalar:<ul><li>Hazımsızlık ve kabızlık gibi sindirim sistemi sorunlarını iyileştirir.</li><li>Kan dolaşımını düzenler ve toksinlerin vücuttan atılmasını sağlar.</li><li>Ödem attırıcı ve idrar söktürücü özelliklere sahiptir.</li><li>Stres yönetimini kolaylaştırır ve migren ağrılarını azaltır.</li><li>Hafızayı güçlendirir, konsantrasyonu artırır ve unutkanlığı azaltır.</li><li>Kas ve eklem rahatsızlıklarının etkilerini minimuma indirir.</li><li>Saç sağlığını destekler, saç diplerinde bulunan bezleri harekete geçirir ve sağlıklı uzamasını sağlar.</li><li>Kadınların hormon dengesini düzenler ve adet söktürücü olarak kullanılabilir.</li><li>Şişlik, sancı ve kramplara faydalıdır.</li><li>Eklemlerde oluşan ağrılarda ve iltihaplarda fayda sağlar.</li><li>Kanserli hücrelere karşı etkilidir ve ciltte oluşan akne ve sivilcelerde olumlu sonuçlar doğurur.</li></ul>Biberiye ekstraktı, sağlık ve yaşam kalitesini artırmak için doğal bir çözüm arayanlar için mükemmel bir seçenektir. Doğanın sunduğu mucizevi bir hediye olan biberiye ekstraktının faydalarından yararlanmak için bugün deneyin!  ",  "medias": [
+    13,14,15
+  ],
+  "prices": [
+    1
+  ],
+  "validFrom": "2025-07-15",
+  "validThru": "9000-12-31",
+  "statusId": 0,
+  "isDeleted": 0
+}
+
+{
+  "description": "Yeni Nesil Damar Otu Karışımlı Ekstrakt 250ml",
+  "productSpecId": 6,
+  "offerCdPrefix": "",
+  "offerCdPostfix": "_250ml",
+  "contentType": "CONTENT",
+  "text": "<b>Yeni Nesil Damar Otu Ekstrakt</b><br /><br />Solunum Sağlığınız İçin Doğal Destek<br />Yeni Nesil Damar Otu Ekstrakt, doğanın gücünü günlük hayatınıza taşır. Yüksek oranda Damar Otu içeren bu özel formül, akciğer enfeksiyonlarından kronik öksürüğe kadar birçok solunum problemine karşı destek sağlar. Özellikle geçmeyen kuru öksürük, astım, bronşit ve KOAH gibi durumlar için doğal bir çözüm sunar.<br />Farklı formülasyonla sunulan bu ürün, sağlığınızı en iyi şekilde desteklemek için hazırlandı. Yüksek kaliteli bileşenlerle hazırlanmış olup, vücudunuzun iyileşme süreçlerini güçlendirmeye destek olur.<br />Doğal bir çözüm arıyorsanız, Yeni Nesil Damar Otu Ekstrakt tam size göre!",
+  "medias": [
+    16,17,18
+  ],
+  "prices": [
+    2
+  ],
+  "validFrom": "2025-07-15",
+  "validThru": "9000-12-31",
+  "statusId": 0,
+  "isDeleted": 0
+}
+
+{
+  "description": "Yeni Nesil Enginar Karışımlı Ekstrakt 250ml",
+  "productSpecId": 7,
+  "offerCdPrefix": "",
+  "offerCdPostfix": "_250ml",
+  "contentType": "CONTENT",
+  "text": "<b>Enginar Ekstraktı Hakkında Bilgi</b><br /><ul><li>Karaciğer sağlığını desteklemeye yardımcı olur.</li><li>Sindirim Sistemini Destekler.</li><li>Kan şekerini düşürmeye yardımcı olur.</li><li>C Vitamini İçerir</li><li>Besleyici zengin içeriğiyle ciltteki sorunların giderilmesine yardımcı olur.</li><li>Antioksidan kaynağıdır. Antioksidanlar serbest radikallerin zararlı etkilerini azaltmaya yardımcı olur.</li><li>Sindirim sorunlarına iyi gelir. Kabızlık ve diğer sindirim sorunları için kullanılabilir.</li><li>Karaciğere faydası olduğundan o rahatsızlıkla ilgili hastalıkların giderilmesine yardımcı olur.</li><li>Bir iltihap hastalığı olan romatizmayı rahatlatmada da oldukça etkilidir.</li><li>Bağışıklık sistemini güçlendirici etkiye sahiptir. </li></ul>  ",
+  "medias": [
+    19,20,21
+  ],
+  "prices": [
+    2
+  ],
+  "validFrom": "2025-07-15",
+  "validThru": "9000-12-31",
+  "statusId": 0,
+  "isDeleted": 0
+}
+{
+  "description": "Yeni Nesil Ginkgo Biloba Ekstrakt 250ml",
+  "productSpecId": 8,
+  "offerCdPrefix": "",
+  "offerCdPostfix": "_250ml",
+  "contentType": "CONTENT",
+  "text": "<b>Ginkgo Biloba Ekstraktı: Doğal Çözümün Gücü</b><br /><br />Ginkgo biloba, binlerce yıldır tıbbi amaçlarla kullanılan bir bitki olup birçok sağlık yararı sağlar. İşte bu eşsiz bitkinin sunduğu bazı faydalar:<br /><ul><li>İltihabı azaltmaya yardımcı olabilir ve kan damarlarının genişlemesini teşvik edip, kan akışını arttırır.</li><li>Demans semptomlarını azaltır ve zihinsel performansı geliştirebilir.</li><li>Kaygıyı azaltır ve depresyon tedavisinde etkilidir.</li><li>Göz sağlığını ve görme yetisini arttırır, baş ağrısı ve migreni tedavi edebilir.</li><li>Astım ve KOAH semptomlarını iyileştirebilir, adet öncesi semptomları azaltır.</li><li>Cinsel işlev bozukluğunu tedavi eder ve cilt sağlığını korur.</li><li>Ginkgo biloba, kan dolaşımını iyileştirir ve kardiyovasküler sorunları giderir.</li><li>Bakterilere karşı vücutta üretilen savunma hücrelerini etkileyerek enflamasyonu azaltır.</li></ul><br />Ginkgo biloba ekstraktı, doğanın sunduğu gücü ve şifayı yaşamınıza getirir. Sağlık ve iyi yaşam arayanlar için mükemmel bir tercihtir. Ginkgo biloba ekstraktının birçok sağlık sorununa karşı destek olabileceğini unutmayın!  ",
+  "medias": [
+    22,23,24
+  ],
+  "prices": [
+    1
+  ],
+  "validFrom": "2025-07-15",
+  "validThru": "9000-12-31",
+  "statusId": 0,
+  "isDeleted": 0
+}
+
+{
+  "description": "Yeni Nesil Tarçın Karışımlı Ekstrak 250ml",
+  "productSpecId": 9,
+  "offerCdPrefix": "",
+  "offerCdPostfix": "_250ml",
+  "contentType": "CONTENT",
+  "text": "<b>Tarçın Ekstraktı: Doğal Şifa Kaynağı</b><br /><br />Tarçın ekstraktı, sağlık açısından birçok fayda sağlayan bir bitkisel üründür. İşte bu eşsiz bitkinin sunduğu bazı faydalar:<br /><ul><li>Antilipidemik özelliğiyle kolesterolü düşürür ve yüksek kan şekeri seviyelerini dengeleyerek diyabet kontrolüne yardımcı olur.</li><li>Solunum yolu hastalıklarının belirtilerini hafifletir ve astım, grip ve soğuk algınlığı gibi durumlar için etkilidir.</li><li>Tansiyonu düşürür ve damarları gevşeterek kalp ve damar sağlığını korur.</li><li>Antioksidan ve antibakteriyel özellikleri sayesinde bağışıklık sistemini güçlendirir ve hastalıklara karşı korur.</li><li>Alzheimer ve Parkinson gibi nörodejeneratif hastalıkların ilerleyişini yavaşlatır ve hastalığı yatıştırır.</li><li>Çörek otunun kolesterolü düşürmeye yardımcı özellikleri vardır ve bağışıklığı güçlendirir.</li><li>Saman nezlesi gibi alerjik semptomları hafifletir ve adet döngüsünü düzenler.</li><li>KOAH hastaları için akciğerleri iyileştirmeye yardımcı olur ve enfeksiyonlara karşı korur.</li><li>Eklem ağrılarını azaltır, karaciğer hasarlarına karşı korur ve mide ülserini önler.</li><li>Bağırsak fonksiyonlarını düzenler, beyin fonksiyonlarını destekler ve genel sağlık üzerinde olumlu etkiler sağlar.</li></ul><br />Tarçın ekstraktı, doğal bir şifa kaynağı olup birçok sağlık sorununa karşı destek olabilir. Sağlık ve iyi yaşam arayanlar için mükemmel bir tercihtir.  ",
+  "medias": [
+    31
+  ],
+  "prices": [
+    2
+  ],
+  "validFrom": "2025-07-15",
+  "validThru": "9000-12-31",
+  "statusId": 0,
+  "isDeleted": 0
+}
+{
+  "description": "Prebiyotik Kemik İliği Tozu 340gr",
+  "productSpecId": 10,
+  "offerCdPrefix": "",
+  "offerCdPostfix": "_340gr",
+  "contentType": "CONTENT",
+  "text": "<b>Probiyotikli Kemik İliği Tozu</b><br /><br />Doğal Kolajen kaynağı Kemik İliği Tozu ve zengin probiyotikler bir arada!<ul><li><i>Probiyotikli Kemik İliği Tozu cilt yenilenmesini destekler : </i>İçeriğindeki, Kolajen ile cildi gençleştirir, kırışıklıkları azaltır. Saç ve tırnak yapısına gözle görülür katkı sağlar.</li><li><i>Probiyotikli Kemik İliği Tozu bağışıklık sistemini güçlendirir : </i>İçeriğindeki, anti inflamatuar etkili aminoasitler Glycine, Proline ve Arginine ile enfeksiyonlara karşı daha dirençli olmanızı sağlar, yara iyileşmelerini hızlandırır.</li><li><i>Probiyotikli Kemik İliği Tozu bağırsak dokusunun onarılmasında etkilidir : </i>İçeriğindeki, Gelatinin ile bağırsaklardaki canlı florayı destekler ve yararlı bakterilerin çoğalmasına yardımcı olur.</li><li><i>Probiyotikli Kemik İliği Tozu iskelet sistemini güçlendirir : </i>İçeriğindeki, Glucosamine ile kemik ve kas dokusunun gelişimine katkı sağlar, onarım ve yenilenmesinde etkili olur.</li><ul>  ",
+  "medias": [
+    31
+  ],
+  "prices": [
+    2
+  ],
+  "validFrom": "2025-07-15",
+  "validThru": "9000-12-31",
+  "statusId": 0,
+  "isDeleted": 0
+}

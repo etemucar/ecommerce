@@ -1,0 +1,202 @@
+{
+  "organizationId": 1,
+  "productCategoryId": 1,
+  "isDefaultCategory": 1,
+  "productSpecCd": "AtKuyrugu",
+  "name": "At Kuyuğu Karışımlı Ekstrakt",
+  "description": "At Kuyuğu Karışımlı Ekstrakt",
+  "productSpecTypeCd": "PHYSICAL",
+  "appliedBillingRateSpecId": 0,
+  "productSpecVolumes": [
+    {
+      "value": 250,
+      "unitTypeCd": "ml",
+      "stId": 1,
+      "logicalDeleteKey": 0
+    }
+  ],
+  "stId": 0,
+  "logicalDeleteKey": 0
+}
+{
+  "organizationId": 1,
+  "productCategoryId": 1,
+  "isDefaultCategory": 1,
+  "productSpecCd": "CaksirOtu",
+  "name": "Çakşır Otu Karışımlı Ekstrakt",
+  "description": "Çakşır Otu Karışımlı Ekstrakt",
+  "productSpecTypeCd": "PHYSICAL",
+  "appliedBillingRateSpecId": 0,
+  "productSpecVolumes": [
+    {
+      "value": 250,
+      "unitTypeCd": "ml",
+      "stId": 1,
+      "logicalDeleteKey": 0
+    }
+  ],
+  "stId": 0,
+  "logicalDeleteKey": 0
+}
+{
+  "organizationId": 1,
+  "productCategoryId": 1,
+  "isDefaultCategory": 1,
+  "productSpecCd": "AlicMeyvesi",
+  "name": "Alıç Meyvesi Karışımlı Ekstrakt",
+  "description": "Yeni Nesil Alıç Meyvesi Karışımlı Ekstrakt",
+  "productSpecTypeCd": "PHYSICAL",
+  "appliedBillingRateSpecId": 0,
+  "productSpecVolumes": [
+    {
+      "value": 250,
+      "unitTypeCd": "ml",
+      "stId": 1,
+      "logicalDeleteKey": 0
+    }
+  ],
+  "stId": 0,
+  "logicalDeleteKey": 0
+}
+{
+  "organizationId": 1,
+  "productCategoryId": 1,
+  "isDefaultCategory": 1,
+  "productSpecCd": "BamyaTohumu",
+  "name": "Bamya Tohumu Karışımlı Ekstrakt",
+  "description": "Yeni Nesil Bamya Tohumu Karışımlı Ekstrakt",
+  "productSpecTypeCd": "PHYSICAL",
+  "appliedBillingRateSpecId": 0,
+  "productSpecVolumes": [
+    {
+      "value": 250,
+      "unitTypeCd": "ml",
+      "stId": 1,
+      "logicalDeleteKey": 0
+    }
+  ],
+  "stId": 0,
+  "logicalDeleteKey": 0
+}
+{
+  "organizationId": 1,
+  "productCategoryId": 1,
+  "isDefaultCategory": 1,
+  "productSpecCd": "BiberiyeYapragi",
+  "name": "Biberiye Yaprağı Ekstrakt",
+  "description": "Yeni Nesil Biberiye Yaprağı Ekstrakt",
+  "productSpecTypeCd": "PHYSICAL",
+  "appliedBillingRateSpecId": 0,
+  "productSpecVolumes": [
+    {
+      "value": 250,
+      "unitTypeCd": "ml",
+      "stId": 1,
+      "logicalDeleteKey": 0
+    }
+  ],
+  "stId": 0,
+  "logicalDeleteKey": 0
+}
+
+{
+  "organizationId": 1,
+  "productCategoryId": 1,
+  "isDefaultCategory": 1,
+  "productSpecCd": "DamarOtu",
+  "name": "Damar Otu Karışımlı Ekstrakt",
+  "description": "Yeni Nesil Damar Otu Karışımlı Ekstrakt",
+  "productSpecTypeCd": "PHYSICAL",
+  "appliedBillingRateSpecId": 0,
+  "productSpecVolumes": [
+    {
+      "value": 250,
+      "unitTypeCd": "ml",
+      "stId": 1,
+      "logicalDeleteKey": 0
+    }
+  ],
+  "stId": 0,
+  "logicalDeleteKey": 0
+}
+
+{
+  "organizationId": 1,
+  "productCategoryId": 1,
+  "isDefaultCategory": 1,
+  "productSpecCd": "Enginar",
+  "name": "Enginar Karışımlı Ekstrakt",
+  "description": "Yeni Nesil Enginar Karışımlı Ekstrakt",
+  "productSpecTypeCd": "PHYSICAL",
+  "appliedBillingRateSpecId": 0,
+  "productSpecVolumes": [
+    {
+      "value": 250,
+      "unitTypeCd": "ml",
+      "stId": 1,
+      "logicalDeleteKey": 0
+    }
+  ],
+  "stId": 0,
+  "logicalDeleteKey": 0
+}
+{
+  "organizationId": 1,
+  "productCategoryId": 1,
+  "isDefaultCategory": 1,
+  "productSpecCd": "GinkgoBiloba",
+  "name": "Ginkgo Biloba Ekstrakt",
+  "description": "Yeni Nesil Ginkgo Biloba Ekstrakt",
+  "productSpecTypeCd": "PHYSICAL",
+  "appliedBillingRateSpecId": 0,
+  "productSpecVolumes": [
+    {
+      "value": 250,
+      "unitTypeCd": "ml",
+      "stId": 1,
+      "logicalDeleteKey": 0
+    }
+  ],
+  "stId": 0,
+  "logicalDeleteKey": 0
+}
+{
+  "organizationId": 1,
+  "productCategoryId": 1,
+  "isDefaultCategory": 1,
+  "productSpecCd": "Tarcin",
+  "name": "Tarçın Karışımlı Ekstrak",
+  "description": "Yeni Nesil Tarçın Karışımlı Ekstrak",
+  "productSpecTypeCd": "PHYSICAL",
+  "appliedBillingRateSpecId": 0,
+  "productSpecVolumes": [
+    {
+      "value": 250,
+      "unitTypeCd": "ml",
+      "stId": 1,
+      "logicalDeleteKey": 0
+    }
+  ],
+  "stId": 0,
+  "logicalDeleteKey": 0
+}
+{
+  "organizationId": 1,
+  "productCategoryId": 2,
+  "isDefaultCategory": 1,
+  "productSpecCd": "KemikIligi",
+  "name": "Kemik İliği Tozu",
+  "description": "Probiyotikli Kemik İliği Tozu",
+  "productSpecTypeCd": "PHYSICAL",
+  "appliedBillingRateSpecId": 0,
+  "productSpecVolumes": [
+    {
+      "value": 340,
+      "unitTypeCd": "gr",
+      "stId": 1,
+      "logicalDeleteKey": 0
+    }
+  ],
+  "stId": 0,
+  "logicalDeleteKey": 0
+}

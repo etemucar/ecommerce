@@ -1,0 +1,84 @@
+{
+  "offerPriceTypeCd": "ONETIME",
+  "name": "YN 250ml Bitkisel Ekstrakt Fiyatı",
+  "description": "250 ml bitkisel ürünler için fiyat",
+  "runFrequency": 0,
+  "runFrequencyTypeCd": "",
+  "currencyCode": "TRL",
+  "price": 980,
+  "priceUnitTypeCd": "PARA",
+  "validFrom": "2000-01-01",
+  "validThru": "900-12-31",
+  "statusId": 1,
+  "isDeleted": 0
+}
+{
+  "offerPriceTypeCd": "ONETIME",
+  "name": "YN 250ml Bitkisel Karışımlı Ekstrakt Fiyatı",
+  "description": "250 ml bitkisel karışımlı ürünler için fiyat",
+  "runFrequency": 0,
+  "runFrequencyTypeCd": "",
+  "currencyCode": "TRL",
+  "price": 1160,
+  "priceUnitTypeCd": "PARA",
+  "validFrom": "2000-01-01",
+  "validThru": "9000-12-31",
+  "statusId": 1,
+  "isDeleted": 0
+}
+{
+  "offerPriceTypeCd": "ONETIME",
+  "name": "EN 250ml Bitkisel Ekstrakt Fiyatı",
+  "description": "250ml bitkisel ekstrakt ürünleri için fiyat",
+  "runFrequency": 0,
+  "runFrequencyTypeCd": "",
+  "currencyCode": "TRL",
+  "price": 575,
+  "priceUnitTypeCd": "PARA",
+  "validFrom": "2000-01-01",
+  "validThru": "9000-12-31",
+  "statusId": 1,
+  "isDeleted": 0
+}
+{
+  "offerPriceTypeCd": "ONETIME",
+  "name": "Probiyotik Kemik İliği Tozu Fiyatı",
+  "description": "Probiyotik kemik iliği tozu için fiyat",
+  "runFrequency": 0,
+  "runFrequencyTypeCd": "",
+  "currencyCode": "TRL",
+  "price": 1160,
+  "priceUnitTypeCd": "PARA",
+  "validFrom": "2000-01-01",
+  "validThru": "9000-12-31",
+  "statusId": 1,
+  "isDeleted": 0
+}
+{
+  "offerPriceTypeCd": "ONETIME",
+  "name": "Probiyotik Ürünler Fiyatı",
+  "description": "Probiyotik ürünler için fiyat",
+  "runFrequency": 0,
+  "runFrequencyTypeCd": "",
+  "currencyCode": "TRL",
+  "price": 300,
+  "priceUnitTypeCd": "PARA",
+  "validFrom": "2000-01-01",
+  "validThru": "9000-12-31",
+  "statusId": 1,
+  "isDeleted": 0
+}
+{
+  "offerPriceTypeCd": "ONETIME",
+  "name": "D-mannoz Fiyatı",
+  "description": "D-mannoz için fiyat",
+  "runFrequency": 0,
+  "runFrequencyTypeCd": "",
+  "currencyCode": "TRL",
+  "price": 575,
+  "priceUnitTypeCd": "PARA",
+  "validFrom": "2000-01-01",
+  "validThru": "9000-12-31",
+  "statusId": 1,
+  "isDeleted": 0
+}

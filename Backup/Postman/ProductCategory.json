@@ -1,0 +1,17 @@
+[
+    {
+        "productCategoryCd": "yeninesilbitkiselkarisimlar",
+        "name": "Yeni Nesil Karışımlı Ekstraktlar",
+        "description": "Yeni Nesil Karışımlı Ekstraktlar"
+    },
+    {
+        "productCategoryCd": "bitkiselkarisimlar",
+        "name": "Bitkisel Karışımlar",
+        "description": "Bitkisel Karışımlar"
+    },
+    {
+        "productCategoryCd": "probiyotikurunler",
+        "name": "Probiyotik Ürünler",
+        "description": "Probiyotik Ürünler"
+    }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "charSpecUseCd": "AtKuyruguStokKodu",
+    "entityId": 1,
+    "charSpecValueCd": "YNEATK-007-1",
+    "description": "At Kuyuğu Karışımlı Ekstrakt Stok Kodu"
+  },
+  {
+    "charSpecUseCd": "CaksirOtuStokKodu",
+    "entityId": 2,
+    "charSpecValueCd": "2A4I7ROB2P",
+    "description": "Çakşır Otu Karışımlı Ekstrakt Stok Kodu"
+  },
+  {
+    "charSpecUseCd": "BamyaTohumuStokKodu",
+    "entityId": 4,
+    "charSpecValueCd": "YNEATK-007",
+    "description": "Yeni Nesil Bamya Tohumu Karışımlı Ekstrakt Stok Kodu"
+  },
+  {
+    "charSpecUseCd": "DamarOtuStokKodu",
+    "entityId": 6,
+    "charSpecValueCd": "YNEZK-006",
+    "description": "Yeni Nesil Damar Otu Karışımlı Ekstrakt Stok Kodu"
+  },
+  {
+    "charSpecUseCd": "EnginarStokKodu",
+    "entityId": 7,
+    "charSpecValueCd": "YNEKETEG-004",
+    "description": "Yeni Nesil Enginar Karışımlı Ekstrakt Stok Kodu"
+  },
+  {
+    "charSpecUseCd": "KemikIligiStokKodu",
+    "entityId": 11,
+    "charSpecValueCd": "LJS8KMMIBD",
+    "description": "Prebiyotik Kemik İliği Tozu Stok Kodu"
+  }
+]

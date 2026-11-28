@@ -1,0 +1,87 @@
+
+{
+    "Ctlg-001": {
+        "en": "Product spec exists",
+        "tr": "Kayıtlı ürün adı"
+    },
+    "Ctlg-002": {
+        "en": "Empty file",
+        "tr": "Boş dosya"
+    },
+    "Ctlg-003": {
+        "en": "Unsuccessfully finished",
+        "tr": "Desteklenmeyen dosya türü"
+    },
+    "Ctlg-004": {
+        "en": "File size exceeds allowed limit",
+        "tr": "Dosya boyutu büyük"
+    },
+    "Ctlg-005": {
+        "en": "File already iexists",
+        "tr": "Dosya zaten mevcut"
+    },
+    "Ctlg-006": {
+        "en": "Product spec does not exists",
+        "tr": "Ürün adı bulunamadı"
+    },
+    "Ctlg-007": {
+        "en": "Char spec value exists",
+        "tr": "Özellik değeri mevcut"
+    },
+    "Ctlg-008": {
+        "en": "Entity spec value exists",
+        "tr": "Varlık özelliği değeri mevcut"
+    },
+    "Ctlg-009": {
+        "en": "Char spec exists",
+        "tr": "Özellik mevcut"
+    },
+    "Gnl-001": {
+        "en": "Input variables needed",
+        "tr": "İstenen veriler eksik"
+    },
+    "Gnl-002": {
+        "en": "Unsuccessfully finished",
+        "tr": "Başarısız işlem"
+    },
+    "Party-001": {
+        "en": "Organization exists",
+        "tr": "Kayıtlı firma"
+    },
+    "Party-002": {
+        "en": "Parent not found",
+        "tr": "Ebeveyn kayıt bulunamadı"
+    },
+    "Party-003": {
+        "en": "User exists",
+        "tr": "Kayıtlı kullanıcı"
+    },
+    "Party-004": {
+        "en": "Organization not exists",
+        "tr": "Firma kaydı bulunamadı"
+    },
+    "Party-005": {
+        "en": "User not exists",
+        "tr": "Kayıtlı kullanıcı bulunamadı"
+    },
+    "Party-006": {
+        "en": "Party role type not exists",
+        "tr": "Kullanıcı tipi bulunamadı"
+    },
+    "Party-007": {
+        "en": "Party not exists",
+        "tr": "Kullanıcı bulunamadı"
+    },
+    "Party-008": {
+        "en": "Individual not exists",
+        "tr": "Bireysel kullanıcı bulunamadı"
+    },
+    "Place-001": {
+        "en": "Place exists",
+        "tr": "Yer mevcut"
+    },
+    "PrdInv-001": {
+        "en": "Not found",
+        "tr": "Veri bulunamadı"
+    }
+}

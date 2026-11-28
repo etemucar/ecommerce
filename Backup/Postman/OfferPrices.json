@@ -1,0 +1,42 @@
+[
+  {
+    "name": "YN 250ml Bitkisel Ekstrakt Fiyatı",
+    "description": "Yeni nesil 250 ml bitkisel ürünler için fiyat",
+    "price": 980
+  },
+  {
+    "name": "YN 250ml Bitkisel Karışımlı Ekstrakt Fiyatı",
+    "description": "Yeni nesil 250 ml bitkisel karışımlı ürünler için fiyat",
+    "price": 1160
+  },
+  {
+    "name": "PB 250ml Bitkisel Ekstrakt Fiyatı",
+    "description": "Probiyotikli 250ml bitkisel ekstrakt ürünleri için fiyat",
+    "price": 850
+  },
+  {
+    "name": "250ml Bitkisel Ekstrakt Fiyatı",
+    "description": "250ml bitkisel ekstrakt ürünleri için fiyat",
+    "price": 800
+  },
+  {
+    "name": "EN 250ml Bitkisel Ekstrakt Fiyatı",
+    "description": "Eski nesiş 250ml bitkisel ekstrakt ürünleri için fiyat",
+    "price": 575
+  },
+  {
+    "name": "Probiyotik Kemik İliği Tozu Fiyatı",
+    "description": "Probiyotik kemik iliği tozu için fiyat",
+    "price": 1160
+  },
+  {
+    "name": "Probiyotik Ürünler Fiyatı",
+    "description": "Probiyotik ürünler için fiyat",
+    "price": 300
+  },
+  {
+    "name": "D-mannoz Fiyatı",
+    "description": "D-mannoz için fiyat",
+    "price": 575
+  }
+]
